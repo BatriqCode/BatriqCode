@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · batriqcode</sub></p>
 <h1>Mohamed Rayen Kamerji</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>Data Science & AI Engineering Student</h2>
 <p>Computer Science Student @TEK-UP University</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Tunisie</sub></p>
